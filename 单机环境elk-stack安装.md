@@ -9,9 +9,7 @@
 把 SELINUX=enforcing 改为 SELINUX=disabled(具体原因不清楚)  
 # 一、安装java
 ## 1、下载Java jdk文件
-jdk8官网链接:  
-https://download.oracle.com/otn-pub/java/jdk/8u191-b12/2787e4a523244c269598db4e85c51e0c/jdk-8u191-linux-x64.rpm  
-（尝试java11未成功）  
+[jdk8链接](https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase8-2177648.html) ，尝试java11未成功  
 ## 2、安装jdk
 如果系统事先安装了OpenJDK，需要先卸载OpenJDK；  
 `rpm -qa | grep` 包名，来查看有没有安装这个包  
@@ -196,8 +194,8 @@ output {
 health status index uuid pri rep docs.count docs.deleted store.size pri.store.size
 ```  
 # 参考：
-https://blog.csdn.net/fanren224/article/details/79888986  
-https://www.cnblogs.com/cheesebar/p/9126171.html  
+[单机环境ELK安装](https://blog.csdn.net/fanren224/article/details/79888986)  
+[在 CentOS7 安装 ELK](https://www.cnblogs.com/cheesebar/p/9126171.html)  
 
 
 
