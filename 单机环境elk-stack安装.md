@@ -45,6 +45,7 @@ node.name: st1-log1st
 path.data: /var/lib/elasticsearch
 path.logs: /var/log/elasticsearch
 network.host: 192.168.xxx.192
+http.port: 9200  
 ```  
 ```
 [root@localhost ~]# systemctl daemon-reload
